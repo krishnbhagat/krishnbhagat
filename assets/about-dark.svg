@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 226" width="960" height="226" role="img" aria-label="About Krishn Bhagat — Ink and Highlighter callout notes">
+  <style>
+    .serif { font-family: 'Source Serif 4', 'Iowan Old Style', Georgia, 'Times New Roman', serif; }
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace; }
+  </style>
+
+  <!-- Card 1: EVERYDAY ANALOGY (Violet) -->
+  <rect x="1" y="1" width="470" height="106" rx="12" fill="#1e1c2a" stroke="#ab8cff" stroke-opacity="0.28" stroke-width="1"/>
+  <rect x="22" y="22" width="7" height="7" rx="1.5" fill="#ab8cff"/>
+  <text class="mono" x="37" y="29" font-size="10.2" font-weight="600" fill="#ab8cff" letter-spacing="1.4">EVERYDAY ANALOGY</text>
+  <text class="serif" x="22" y="59" font-size="14.2" font-style="italic" fill="#eceef3">Think of a caffeinated notebook that refuses to be ugly —</text>
+  <text class="serif" x="22" y="81" font-size="14.2" font-style="italic" fill="#c2c6d1">learns hard math, builds clean tools, ships before overthinking.</text>
+
+  <!-- Card 2: DEFINITION (Cyan) -->
+  <rect x="489" y="1" width="470" height="106" rx="12" fill="#16212a" stroke="#59c8fd" stroke-opacity="0.28" stroke-width="1"/>
+  <rect x="510" y="22" width="7" height="7" rx="1.5" fill="#59c8fd"/>
+  <text class="mono" x="525" y="29" font-size="10.2" font-weight="600" fill="#59c8fd" letter-spacing="1.4">DEFINITION: STACK &amp; FOCUS</text>
+  <text class="serif" x="510" y="59" font-size="14.6" fill="#eceef3">BS in Data Science @ IIT Madras. Building interactive study</text>
+  <text class="serif" x="510" y="81" font-size="14.6" fill="#c2c6d1">systems, visual explainers &amp; fast zero-bloat web apps.</text>
+
+  <!-- Card 3: WORKED EXAMPLE (Teal) -->
+  <rect x="1" y="119" width="470" height="106" rx="12" fill="#122324" stroke="#2dd4bf" stroke-opacity="0.28" stroke-width="1"/>
+  <rect x="22" y="140" width="7" height="7" rx="1.5" fill="#2dd4bf"/>
+  <text class="mono" x="37" y="147" font-size="10.2" font-weight="600" fill="#2dd4bf" letter-spacing="1.4">WORKED EXAMPLE: NERDHUB</text>
+  <text class="sans" x="22" y="177" font-size="14" fill="#eceef3"><tspan font-weight="600">4,623</tspan> past questions · <tspan font-weight="600">13</tspan> subjects · <tspan font-weight="600">7</tspan> OPPE tracks</text>
+  <text class="serif" x="22" y="199" font-size="14.2" font-style="italic" fill="#c2c6d1">Free, offline-friendly, no sign-up required — built for students.</text>
+
+  <!-- Card 4: KNOWN TRAP (Orange + Left Bar) -->
+  <rect x="489" y="119" width="470" height="106" rx="12" fill="#261d19" stroke="#ff9646" stroke-opacity="0.30" stroke-width="1"/>
+  <rect x="489" y="131" width="3.5" height="82" rx="1.7" fill="#ff9646"/>
+  <rect x="510" y="140" width="7" height="7" rx="1.5" fill="#ff9646"/>
+  <text class="mono" x="525" y="147" font-size="10.2" font-weight="600" fill="#ff9646" letter-spacing="1.4">KNOWN TRAP: DO NOT REPEAT</text>
+  <text class="serif" x="510" y="177" font-size="14.6" font-style="italic" fill="#eceef3">“Just one tiny spacing tweak” at 1:15 AM — three hours</text>
+  <text class="serif" x="510" y="199" font-size="14.6" font-style="italic" fill="#c2c6d1">later it’s a brand-new design system and custom art.</text>
+</svg>
