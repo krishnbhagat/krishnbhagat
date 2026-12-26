@@ -29,7 +29,7 @@
     <text class="mono" x="15" y="53" font-size="10.5" fill="#9da1ae" letter-spacing="1.6">KB-001  ·  DATA ALCHEMIST  ·  IST +05:30</text>
 
     <!-- Serif Display Title + Highlighter Underline Stroke -->
-    <rect x="0" y="118" width="348" height="14" rx="4" fill="#6f97ff" opacity="0.24"/>
+    <rect x="0" y="120" width="346" height="11" rx="3.5" fill="#6f97ff" opacity="0.26"/>
     <text class="serif" x="0" y="127" font-size="54" font-weight="600" fill="#eceef3" letter-spacing="-1.6">Krishn Bhagat</text>
 
     <!-- Charming / Ambitious Italic Serif Lead -->
